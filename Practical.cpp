@@ -426,22 +426,22 @@
 
 
 
-#include <iostream>
-#include <memory>
-using namespace std;
-class Student{
-public:
-string name;
-int rollNo;
-Student(string name,int rollNo){
-    this->name=name;
-    this->rollNo=rollNo;
-}
-};
+// #include <iostream>
+// #include <memory>
+// using namespace std;
+// class Student{
+// public:
+// string name;
+// int rollNo;
+// Student(string name,int rollNo){
+//     this->name=name;
+//     this->rollNo=rollNo;
+// }
+// };
 
-int main(){
-    shared_ptr<Student> ptr=make_shared<Student>("Dhruv",22);
-    cout<<ptr->name<<endl;
-    shared_ptr <Student> ptr1=ptr;
-    cout<<ptr1->rollNo<<endl;
-}
+// int main(){
+//     shared_ptr<Student> ptr=make_shared<Student>("Dhruv",22);
+//     cout<<ptr->name<<endl;
+//     shared_ptr <Student> ptr1=ptr;
+//     cout<<ptr1->rollNo<<endl;
+// }
